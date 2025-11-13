@@ -1,0 +1,2 @@
+token=123
+domain=mydomain.com
